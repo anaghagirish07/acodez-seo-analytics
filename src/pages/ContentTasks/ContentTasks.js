@@ -49,10 +49,9 @@ const ContentTasks = () => {
 
   useEffect(() => {
     let data = [...tasks];
-
     if (search) {
       data = data.filter((item) =>
-        item.title.toLowerCase().includes(search.toLowerCase())
+        item.task.toLowerCase().includes(search.toLowerCase())
       );
     }
 
@@ -125,7 +124,7 @@ const ContentTasks = () => {
   const handleEdit = (row) => {
     setIsEdit(true);
     setEditTaskId(row.id);
-    setTaskTitle(row.title);
+    setTaskTitle(row.task);
     setWordCount(row.wordCount);
     setAssignee(row.assignee);
     setDueDate(row.dueDate);

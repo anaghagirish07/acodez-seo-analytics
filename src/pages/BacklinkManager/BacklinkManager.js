@@ -53,10 +53,9 @@ const BacklinkManager = ({ theme }) => {
 
     if (search) {
       data = data.filter((item) =>
-        item.title.toLowerCase().includes(search.toLowerCase())
+        item.task.toLowerCase().includes(search.toLowerCase())
       );
     }
-
     if (status !== "all") {
       data = data.filter((item) => item.status === status);
     }
@@ -101,7 +100,7 @@ const BacklinkManager = ({ theme }) => {
   const handleEdit = (row) => {
     setIsEdit(true);
     setEditTaskId(row.id);
-    setTaskTitle(row.title);
+    setTaskTitle(row.task);
     setTargetUrl(row.targetUrl);
     setAssignee(row.assignee);
     setDueDate(row.dueDate);

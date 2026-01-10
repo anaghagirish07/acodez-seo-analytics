@@ -50,7 +50,7 @@ const NormalTasks = () => {
 
     if (search) {
       data = data.filter((item) =>
-        item.title.toLowerCase().includes(search.toLowerCase())
+        item.task.toLowerCase().includes(search.toLowerCase())
       );
     }
 
@@ -106,7 +106,7 @@ const NormalTasks = () => {
   const handleEdit = (row) => {
     setIsEdit(true);
     setEditTaskId(row.id);
-    setTaskTitle(row.title);
+    setTaskTitle(row.task);
     setDescription(row.description);
     setAssignee(row.assignee);
     setDueDate(row.dueDate);
