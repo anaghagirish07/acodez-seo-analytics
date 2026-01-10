@@ -1,19 +1,25 @@
-.sidebar-container {
-  width: 240px;
-  height: 100vh;
-  background: #111214;
-  padding: 20px 15px;
+.sidebar {
+  width: 230px;
   display: flex;
   flex-direction: column;
-  position: fixed;
-  color: #d1d5db;
+  background: var(--sidebar-bg);
+  color: var(--text-primary);
+  padding: 16px;
+  border-left: 1px solid var(--sidebar-border);
+  border-right: 1px solid var(--sidebar-border);
 }
 
 .sidebar-header {
   display: flex;
   align-items: center;
   gap: 12px;
-  margin-bottom: 25px;
+  margin-left: 10px;
+}
+
+.sidebar-header h2 {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--text-primary);
 }
 
 .logo-icon {
@@ -27,75 +33,78 @@
   color: white;
 }
 
-.sidebar-header h2 {
-  font-size: 17px;
-  font-weight: 600;
-  color: #f9fafb;
+.sidebar-divider {
+  height: 1px;
+  width: 100%;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(255, 255, 255, 0.15),
+    transparent
+  );
+  margin: 16px 0;
+}
+
+.light .sidebar-divider {
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(0, 0, 0, 0.1),
+    transparent
+  );
 }
 
 .sidebar-menu {
   list-style: none;
   padding: 0;
   margin: 0;
+  flex: 1;
 }
 
 .menu-link {
   display: flex;
   align-items: center;
   gap: 12px;
-  padding: 10px 14px;
-  margin-bottom: 6px;
-  border-radius: 12px;
+  padding: 7px 20px;
+  border-radius: 6px;
+  color: var(--text-secondary);
   text-decoration: none;
-  color: #9ca3af;
+  margin-bottom: 8px;
+  transition: all 0.2s;
   font-size: 14.5px;
-  transition: all 0.2s ease;
 }
 
 .menu-link:hover {
-  background: #1f2933;
-  color: #f9fafb;
+  background: var(--hover-bg);
 }
 
 .menu-link.active {
-  background: #e02424;
-  color: #ffffff;
+  background: #e53935;
+  color: #fff;
 }
 
 .menu-icon {
-  font-size: 16px;
-  color: #9ca3af;
-}
-
-.menu-link.active .menu-icon {
-  color: white;
-}
-
-.menu-label {
-  flex: 1;
+  display: flex;
 }
 
 .sidebar-footer {
-  margin-top: 300px;
+  margin-top: 16px;
   display: flex;
   flex-direction: column;
   gap: 12px;
 }
 
-.light-mode-btn {
-  background: transparent;
-  border: 1px solid #2a2a2a;
-  color: #f9fafb;
-  padding: 10px 14px;
-  border-radius: 12px;
+.theme-toggle {
+  width: 100%;
+  border: none;
+  background: var(--card-bg);
+  color: var(--text-primary);
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
   display: flex;
   align-items: center;
-  gap: 10px;
-  cursor: pointer;
-}
-
-.light-mode-btn:hover {
-  background: #1f2933;
+  gap: 16px;
 }
 
 .help-box {

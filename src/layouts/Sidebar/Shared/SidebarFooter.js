@@ -1,14 +1,26 @@
 import React from "react";
-import { FaSun } from "react-icons/fa";
+import { FaSun , FaMoon } from "react-icons/fa";
 
-const SidebarFooter = () => {
+const SidebarFooter = (props) => {
+  const { theme, setTheme } = props;
+
+  const toggleTheme = () => {
+    setTheme(theme === "dark" ? "light" : "dark");
+  };
+
   return (
     <div className="sidebar-footer">
-      <button className="light-mode-btn">
-        <FaSun />
-        <span>Light Mode</span>
+      <button className="theme-toggle" onClick={toggleTheme}>
+        {theme === "dark" ? (
+          <>
+            <FaSun /> Light Mode
+          </>
+        ) : (
+          <>
+            <FaMoon /> Dark Mode
+          </>
+        )}
       </button>
-
       <div className="help-box">
         <h4>Need Help?</h4>
         <p>Check our documentation</p>

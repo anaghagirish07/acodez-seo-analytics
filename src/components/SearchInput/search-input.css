@@ -1,0 +1,33 @@
+.search-input-wrapper {
+  width: 220px;
+}
+
+.search-input-field {
+  width: 50%;
+  height: 44px;
+
+  padding: 0 14px;
+  font-size: 14px;
+  color: #ffffff;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.04),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.search-input-field::placeholder {
+  color: #9ca3af;
+}
+
+.search-input-field:focus {
+  border: 1px solid #ef4444;
+  box-shadow: 0 0 0 1px rgba(239, 68, 68, 0.6);
+}

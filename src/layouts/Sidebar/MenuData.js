@@ -24,10 +24,10 @@ const menuData = [
   },
   {
     id: 4,
-    label: "New Tasks",
+    label: "Normal Tasks",
     showSidebar: true,
     menuIcon: <FaCheckSquare />,
-    path: "/newTasks",
+    path: "/normalTasks",
   },
 ];
 
